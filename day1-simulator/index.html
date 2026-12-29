@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>First day in the OR</title>
+<meta name="claude:search" content="Interactive anesthesia machine trainer in English. Tap parts of a realistic anesthesia workstation picture, take a recognition quiz, tick a pre-use check, answer six picture scenarios by tapping a numbered part, manage five simulated equipment failures on a live monitor, and review mistakes at 1, 3, 7 and 14 days. Teal operating room look. Also: anesthesia simulator, equipment failure drill.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a2224);--ink:light-dark(#10292b,#e9f4f3);--soft:light-dark(#e3f0ef,#123437);--line:light-dark(#9dbfbe,#2f5b5e);--teal:#0c4c50;--hot:#e4502a;--hotink:light-dark(#b23413,#ff9474)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Arial,sans-serif;line-height:1.25;margin:0}
+h1{font-size:clamp(30px,5vw,44px)}h2{font-size:22px}h3{font-size:18px}
+p{margin:8px 0;max-width:68ch}
+.pad{padding-inline:max(4vw,16px)}
+header{background:var(--teal);color:#fff;padding-block:22px 14px}
+header p{margin:6px 0 14px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 16px/1.5 "IBM Plex Sans",Arial,sans-serif;min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer;text-align:start}
+nav button{background:transparent;color:#fff;border-color:#6fa3a4}
+nav button[aria-pressed=true]{background:#fff;color:#0c4c50;border-color:#fff}
+button:focus-visible,[data-p]:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;padding-block:22px 36px;max-width:1300px;margin:auto;align-items:start}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+#rig{width:100%;height:auto;display:block;background:var(--soft);border-radius:10px}
+#rig text{font:700 30px Arial,sans-serif;fill:#fff;text-anchor:middle}#tags{pointer-events:none}#tags circle{fill:#c23f1b;stroke:#fff;stroke-width:4}#tags .sel circle{fill:#0c4c50}
+[data-p]{cursor:pointer}[data-p] .b{fill:#fff0;stroke:#fff0;stroke-width:7}[data-p]:hover .b{stroke:#fff}[data-p].on .b{stroke:var(--hot);fill:#e4502a22}[data-p]:focus-visible{outline:0}[data-p]:focus-visible .b{stroke:#ffd23f}
+.mon{background:#071517;color:#fff;border-radius:10px;padding:12px;direction:ltr;margin-bottom:14px}
+.mon svg{display:block;width:100%;height:92px;overflow:hidden}
+.mon line{stroke:#7fa3a4;stroke-width:1.5;stroke-dasharray:5 5}
+@media(max-width:860px){main.f>:first-child{display:none}}
+.mon path{fill:none;stroke:#ffe14d;stroke-width:2.5}
+#wave{animation:go 3.2s linear infinite}@keyframes go{to{transform:translateX(-80px)}}
+@media(prefers-reduced-motion:reduce){#wave{animation:none}}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;margin-top:8px}
+.nums div{font:400 13px/1.3 Arial,sans-serif;color:#bcd3d3}.nums b{display:block;font:700 23px/1.2 Arial,sans-serif;color:#fff}.nums .bad b{color:#ff8a66}
+.opts{display:grid;gap:8px;margin-top:12px}
+.say{border:1.5px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:12px;background:var(--soft)}
+.say b{color:var(--hotink)}
+.go{background:var(--hot);border-color:var(--hot);color:#fff;background:#c23f1b}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+input[type=checkbox]{width:24px;height:24px;flex:none;margin:2px 0;accent-color:#c23f1b}
+.item{padding:12px 0;border-bottom:1px solid var(--line)}
+.sub{font-size:14px}
+main.q #panel{order:-1}@media(min-width:861px){main.q #panel{order:0}}
+.key{direction:ltr;display:flex;flex-wrap:wrap;gap:4px 18px;background:#071517;color:#fff;border-radius:8px;padding:8px 14px;font:700 17px/1.5 Arial,sans-serif}.key .bad{color:#ff8a66}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+figure{margin:0}figure svg{display:block;width:100%;height:auto;background:#e3f0ef;border-radius:8px}figure text{font:700 13px Arial,sans-serif;fill:#10292b;text-anchor:middle;direction:ltr}
+figcaption{font-size:15px;line-height:1.55;margin-top:6px}
+.shot{display:block;width:100%;height:auto;border-radius:10px;margin:14px 0 18px}
+header a{color:#fff;display:inline-block;padding:8px 0}
+footer{background:var(--teal);color:#fff;padding-block:18px 26px;font-size:14px}footer a{color:#fff}
+</style>
+</head>
+<body>
+<header class="pad"><h1>First day in the OR</h1>
+<p>Learn the anesthesia machine part by part, then rescue the patient when it fails.</p>
+<a href="ar.html" lang="ar">العربية</a>
+<nav id="tabs"></nav></header>
+<main class="pad">
+<section aria-label="Anesthesia machine">
+<svg id="rig" viewBox="0 0 1400 1050" role="group" aria-label="Anesthesia machine">
+<image href="photos/machine.jpg" width="1400" height="1050"/>
+<g data-p="pipe"><path class="b" d="M125 298h66l18 125 55 85 50-12v36l-58 18-75-62-45-135z"/></g>
+<g data-p="cyl"><rect class="b" x="212" y="622" width="164" height="424" rx="12"/></g>
+<g data-p="gauge"><rect class="b" x="404" y="216" width="140" height="80" rx="12"/></g>
+<g data-p="flow"><rect class="b" x="424" y="306" width="108" height="238" rx="12"/></g>
+<g data-p="vap"><rect class="b" x="562" y="260" width="106" height="220" rx="12"/></g>
+<g data-p="bellows"><rect class="b" x="670" y="404" width="108" height="144" rx="12"/></g>
+<g data-p="scav"><path class="b" d="M764 736l66 22 60 70 48 92v82l-54 26-16-36 32-34-10-70-36-60-34-42-56-14z"/></g>
+<g data-p="circuit"><path class="b" d="M518 648l44-6 126 152 20-152h36l4 98-18 110 58 70 40-40 4-180h56v160l-34 100-62 32-62-22-38-70-6-30-86-136-82-44z"/></g>
+<g data-p="valves"><ellipse class="b" cx="508" cy="601" rx="62" ry="38"/><ellipse class="b" cx="783" cy="587" rx="58" ry="36"/></g>
+<g data-p="flush"><circle class="b" cx="785" cy="652" r="26"/></g>
+<g data-p="apl"><rect class="b" x="634" y="572" width="78" height="56" rx="12"/></g>
+<g data-p="bag"><ellipse class="b" cx="945" cy="620" rx="58" ry="130"/></g>
+<g data-p="lime"><rect class="b" x="468" y="694" width="152" height="176" rx="12"/></g>
+<g data-p="mon"><rect class="b" x="874" y="90" width="248" height="228" rx="12"/></g>
+<g data-p="suct"><rect class="b" x="1068" y="416" width="178" height="186" rx="12"/></g>
+<g data-p="ambu"><rect class="b" x="1118" y="596" width="280" height="126" rx="12"/></g>
+<g id="tags"></g>
+</svg>
+<p class="sub">AI-generated teaching picture. A real machine will differ in layout and detail.</p>
+</section>
+<section id="panel" aria-live="polite"></section>
+</main>
+<footer class="pad"><p>For education only. All cases are fictional. Doing well here does not authorise independent patient care: direct supervision and practical sign-off are required. Your hospital protocol and the device manual always come first.</p>
+<p>Sources: <a href="https://doi.org/10.1111/j.1365-2044.2012.07163.x">AAGBI, Checking Anaesthetic Equipment 2012</a> (under review), <a href="https://www.apsf.org/article/new-guidelines-available-for-pre-anesthesia-checkout/">ASA pre-anesthesia checkout 2008</a>, <a href="https://vam.anest.ufl.edu/hypoxicpipediscussion2.html">UF Virtual Anesthesia Machine</a>. Checked through search excerpts, so read the originals.</p></footer>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// id, English name, function, what goes wrong
+const P=[
+['pipe','O2 pipeline','Carries O2 from the hospital supply to the machine','If the pressure falls, open the backup cylinder. If the gas itself is wrong (crossover), you must also disconnect the hose from the wall.'],
+['cyl','Backup O2 cylinder','Reserve O2 on the machine if the hospital supply fails','Close it after the check, or it can empty without anyone noticing.'],
+['gauge','Pressure gauges','Show the pipeline and cylinder pressures','Normal pressure does not prove that the gas is O2. Only the O2 analyser does.'],
+['flow','Flowmeters','Set how much of each fresh gas flows','Check the hypoxic guard: it must not allow N2O without enough O2.'],
+['vap','Vaporiser','Adds a set concentration of volatile agent to the gas','Check that it is seated, filled, and that the filler port is closed. A badly seated vaporiser can leak.'],
+['flush','O2 flush','Delivers very high flow O2 that bypasses the vaporiser','Using it during a ventilator inspiration can cause barotrauma. It also dilutes the volatile agent.'],
+['bellows','Ventilator bellows','Pushes each breath to the patient automatically','Ascending bellows that fail to refill usually mean a leak or a disconnection.'],
+['valves','Unidirectional valves','Keep gas moving one way round the circle','If a valve sticks open, the patient rebreathes CO2.'],
+['apl','APL valve','Limits the pressure during manual ventilation','Left closed, pressure rises fast: risk of barotrauma and falling cardiac output.'],
+['bag','Reservoir bag','Stores gas and lets you ventilate by hand','Your hand is a monitor here: it feels compliance, leaks and the patient breathing.'],
+['circuit','Breathing circuit and Y-piece','Carries gas to the patient and back','The most common site of disconnection. Trace it by hand from patient to machine.'],
+['lime','Soda lime (CO2 absorber)','Removes CO2 from the returning gas','When it is exhausted, inspired CO2 rises. Colour helps, but the capnogram matters more.'],
+['scav','Scavenging','Takes waste gas out of the room','It protects the team from volatile agents and N2O.'],
+['mon','Patient monitor','Shows SpO2, ECG, NIBP and capnography','Set the alarm limits before every case. A screen never replaces watching the patient.'],
+['suct','Suction','Clears secretions and vomit from the airway','It must be working and within reach before induction.'],
+['ambu','Self-inflating bag','Ventilates the patient even if the whole machine stops','Check it first every day, together with an independent O2 source.']];
+const by=Object.fromEntries(P.map(p=>[p[0],p]));
+const N={hr:76,spo2:99,et:36,fico2:0,fio2:50,paw:18,pipe:4.1,cap:'n'};
+const F=[
+{t:'Falling supply pressure',c:'Fictional patient, 45 years old, under general anesthesia. Sudden alarm: O2 supply pressure low.',end:'The patient is safe on the cylinder. Work out the time left, call engineering, and agree a plan with the surgeon.',s:[
+{id:'f1a',v:{pipe:1.2,fio2:48},q:'Pipeline pressure is falling. First step?',o:['Open the backup O2 cylinder fully and call for help','Turn up the volatile agent','Silence the alarm and watch','Send the cylinder for maintenance'],w:'You need another O2 source now. Open it fully, then watch FiO2 to confirm that O2 is really arriving.'},
+{id:'f1b',v:{pipe:0,fio2:50},q:'The cylinder is on. How do you make it last longer?',o:['Lower the fresh gas flow, and ventilate by hand if the ventilator is O2 driven','Raise the fresh gas flow to 10 L/min','Use the O2 flush with every breath','Open N2O in place of O2'],w:'An O2-driven ventilator can empty a full E cylinder in an hour or less.'}]},
+{t:'The gauge says normal',c:'After work on the gas supply, FiO2 is falling although only O2 is turned on. Pipeline pressure is normal.',end:'Real O2 is arriving from a known source. Do not return to the pipeline until it is formally tested, and warn every theatre.',s:[
+{id:'f2a',v:{fio2:14,spo2:91,hr:96},q:'Which dangerous explanation must you act on?',o:['Pipeline crossover: the supply gas is not O2','The soda lime is exhausted','The APL valve is closed','The patient is too deeply anesthetised'],w:'Normal pressure with falling FiO2 means gas is flowing, but it is not O2. Trust the analyser until it is proved wrong.'},
+{id:'f2b',v:{fio2:10,spo2:84,hr:112},q:'What do you do now?',o:['Disconnect the O2 hose from the wall and open the cylinder','Only open the cylinder','Press the O2 flush','Change the SpO2 probe'],w:'Opening the cylinder alone is not enough: pipeline pressure is higher than the regulated cylinder pressure, so the wrong gas keeps flowing. Disconnect first, then open the cylinder. The flush would deliver more of the wrong gas.'},
+{id:'f2c',v:{fio2:12,spo2:80,hr:118,pipe:0},q:'FiO2 has still not risen. The safest step?',o:['Ventilate with a self-inflating bag from an independent O2 cylinder, and continue anesthesia IV','Wait two minutes','Raise the tidal volume on the same machine','Start changing the soda lime'],w:'When you doubt the machine, take the patient off it. Oxygenate first, then look for the cause.'}]},
+{t:'The capnogram disappears',c:'The surgeon asks for the table to be moved. Straight afterwards EtCO2 is a flat line and airway pressure is close to zero.',end:'The connection and the waveform are back. Secure the circuit and recheck it every time the patient is moved.',s:[
+{id:'f3a',v:{et:0,cap:'f',paw:1,spo2:98},q:'Most likely cause?',o:['Circuit disconnection','Bronchospasm','Malignant hyperthermia','Exhausted soda lime'],w:'Lost pressure with a flat capnogram after movement: disconnection. In bronchospasm the pressure rises.'},
+{id:'f3b',v:{et:0,cap:'f',paw:1,spo2:95,hr:88},q:'What do you do?',o:['Look at the patient and check the pulse, then trace the circuit from patient to machine and reconnect it','Send an ABG and wait','Raise the respiratory rate','Replace the capnograph'],w:'Start with the patient: a flat EtCO2 can also be cardiac arrest. If you cannot find the fault within seconds, use the self-inflating bag.'}]},
+{t:'The baseline is not zero',c:'A long case with low-flow anesthesia. You notice that the capnogram baseline is rising.',end:'Inspired CO2 is back to zero. Change the absorbent as the machine manual describes.',s:[
+{id:'f4a',v:{fico2:7,et:47,cap:'r',hr:92},q:'What does this shape mean?',o:['Rebreathing: the patient is inhaling CO2','Esophageal intubation','Circuit disconnection','Hyperventilation'],w:'Inspired CO2 should be close to zero. A raised baseline means exhausted soda lime or a unidirectional valve that is not closing.'},
+{id:'f4b',v:{fico2:8,et:50,cap:'r',hr:96},q:'Fastest temporary fix?',o:['Raise the fresh gas flow','Lower the fresh gas flow','Close the APL valve','Stop the ventilator'],w:'High flow washes CO2 out of the circle and buys time to change the soda lime. If nothing improves, suspect the valves.'}]},
+{t:'High airway pressure',c:'The patient is intubated. Peak airway pressure is 42 and the capnogram has a shark-fin shape.',end:'You found a kinked tube and straightened it, and the pressure fell. If that had not been the cause, next come bronchospasm, pneumothorax and endobronchial intubation.',s:[
+{id:'f5a',v:{paw:42,et:44,cap:'s',spo2:96,hr:98},q:'First action?',o:['100% O2, ventilate by hand to feel compliance, and call for help','Raise the tidal volume','Raise the pressure alarm limit','Wait for the surgeon to finish'],w:'Manual ventilation confirms that the problem is real and gives you feedback through your hand.'},
+{id:'f5b',v:{paw:42,et:46,cap:'s',spo2:94,hr:102},q:'The bag feels stiff. What do you check first?',o:['The tube: kinking, biting or blockage, and pass a suction catheter','The scavenging','The NIBP cuff','The vaporiser level'],w:'Work in order: circuit, then tube, then patient. If the catheter will not pass, the tube is blocked.'}]}];
+const C=[['ambu','Self-inflating bag working, with an independent O2 source'],['gauge','Power, battery and the manufacturer self-test'],['pipe','Tug test on the gas hoses, and normal pressures'],['cyl','Enough O2 in the cylinder, then close it'],['flow','Flowmeters, hypoxic guard, O2 analyser and O2 failure alarm'],['suct','Strong suction within reach'],['vap','Vaporisers seated and filled, filler ports closed'],['valves','Valves moving, no leak or obstruction in the circuit'],['lime','Soda lime a healthy colour'],['apl','APL valve opens and closes'],['bellows','Ventilator working on a test lung'],['scav','Scavenging connected'],['mon','Monitors working, alarm limits set'],['bag','Two-bag test last. Repeat the breathing system check before every case']];
+// Picture lesson. a: part to tap, k: readings [text, abnormal], w: lesson, do: steps, f: photo, p: optional drawings [svg, caption]
+const cap=(y,d)=>`<path d="M12 104h176" stroke="#567" stroke-dasharray="5 5"/><text x="26" y="120">0</text><path d="${d}" fill="none" stroke="#8a5a00" stroke-width="4"/>`,
+G=[
+{id:'v1',f:'ambu',a:'ambu',c:'The whole machine has stopped: no power and no gas. The patient is asleep and not breathing.',k:[['Machine OFF',1],['Gas flow 0',1]],q:'Which number do you use to ventilate the patient?',o:['bag','bellows','flush'],
+w:'A self-inflating bag springs back into shape by itself, so it does not need the machine. The reservoir bag fills with machine gas, so it empties once the gas stops.',
+do:['Call for help early.','Connect the self-inflating bag to an independent O2 source. Without it the patient gets room air, about 21% O2.','Continue anesthesia IV, because the volatile agent stopped with the machine.']},
+{id:'v2',f:'cylinder',a:'cyl',c:'The machine is working and the patient is stable, but the wall O2 pressure is falling.',k:[['O2 pipe 1.2 bar',1],['SpO2 99%'],['FiO2 48%']],q:'Which number is the reserve O2 supply that you open?',o:['flush','flow','pipe'],
+w:'The backup O2 cylinder is the reserve tank on the machine. Open it fully and confirm the FiO2.',
+do:['Open the cylinder fully and call for help.','Watch FiO2 to confirm that O2 is really arriving.','Lower the fresh gas flow, and ventilate by hand if the ventilator is O2 driven.','Call engineering.']},
+{id:'v3',f:'pipeline',a:'pipe',c:'After work on the gas supply, FiO2 is falling although pipeline pressure is normal. Gas is flowing, but it is probably not O2. You opened the cylinder and FiO2 is still falling.',k:[['FiO2 14%',1],['O2 pipe 4.1 bar'],['SpO2 91%',1]],q:'Which number must be disconnected from the wall?',o:['cyl','gauge','scav'],
+w:'This is a pipeline crossover. Pipeline pressure is higher than the regulated cylinder pressure, so the wrong gas keeps flowing until you disconnect the hose.',
+do:['Disconnect the O2 hose from the wall and leave the cylinder open. Next time disconnect first, then open the cylinder.','If FiO2 does not rise at once, use a self-inflating bag with independent O2.','Do not press the O2 flush while the hose is connected: it delivers more of the wrong gas.','Warn every theatre.']},
+{id:'v4',f:'circuit',a:'circuit',c:'The operating table was moved. Straight afterwards the capnogram went flat and the pressure dropped. The pulse is present.',k:[['EtCO2 0',1],['Paw 1',1],['SpO2 98%'],['HR 78']],q:'Which number do you trace by hand first?',o:['lime','vap','scav'],
+w:'Lost pressure with a flat capnogram after movement is usually a circuit disconnection. Trace from patient to machine until you find it.',
+do:['Look at the patient and check the pulse: a flat EtCO2 can be cardiac arrest.','Trace the circuit from patient to machine and reconnect it.','If you cannot find the gap at once, use the self-inflating bag.']},
+{id:'v5',f:'sodalime',a:'lime',c:'A long low-flow case. The capnogram baseline is rising and no longer returns to zero. The valves move normally, but the granules that absorb CO2 have changed colour.',k:[['FiCO2 7',1],['EtCO2 47',1],['SpO2 98%']],q:'Which number is used up and needs changing?',o:['vap','bellows','suct'],
+w:'Soda lime removes CO2 from the returning gas. When it is exhausted the patient rebreathes CO2 and the baseline rises.',
+do:['Raise the fresh gas flow as a quick temporary fix.','Change the absorbent as the machine manual describes.','If nothing improves, check the unidirectional valves.'],
+p:[[cap(0,'M12 88h8l6-56 28-5 6 61h26l6-56 28-5 6 61h26l6-56 26-5'),'Baseline above zero: rebreathing.'],[cap(0,'M12 104h8l6-68 28-5 6 73h26l6-68 28-5 6 73h26l6-68 26-5'),'Baseline back at zero: normal.']]},
+{id:'v6',f:'apl',a:'apl',c:'You are ventilating by hand with the reservoir bag. The bag swells and stiffens, and the pressure climbs without falling between breaths.',k:[['Paw 38, rising',1],['SpO2 97%'],['BP 88/50',1]],q:'Which valve must you open?',o:['valves','flush','gauge'],
+w:'The APL valve lets out excess gas during manual ventilation. If it is closed, pressure builds up: risk of barotrauma and falling cardiac output.',
+do:['Open the APL valve at once and watch the pressure and BP.','If the pressure stays high, disconnect the patient from the circuit and use a self-inflating bag.','Then look for an obstruction in the circuit or tube, or a cause in the patient.']}];
+const NUM={pipe:[225,490],cyl:[300,900],gauge:[475,222],flow:[530,330],vap:[617,440],flush:[785,704],bellows:[724,424],valves:[508,560],apl:[673,556],bag:[945,620],circuit:[765,960],lime:[545,780],scav:[918,890],mon:[1090,110],suct:[1122,480],ambu:[1290,650]},no=id=>P.findIndex(p=>p[0]===id)+1;
+const Q={};F.forEach(f=>f.s.forEach(s=>Q[s.id]={q:f.c+' '+s.q,o:s.o,w:s.w}));
+G.forEach(g=>Q[g.id]={q:g.c+' '+g.q.replace('Which number','Which part'),o:[g.a,...g.o].map(x=>by[x][1]),w:g.w});
+P.forEach((p,i)=>Q['p-'+p[0]]={q:'Which part is this: '+p[2].toLowerCase()+'?',o:[p,P[(i+3)%16],P[(i+7)%16],P[(i+11)%16]].map(x=>x[1]),w:p[3]});
+let S={tab:'learn',part:'ambu',find:null,n:0,ok:0,f:null,st:0,hit:0,checks:[],g:0,gd:0,gw:[]},E={},db=null,saveMsg='Loading notebook...';
+const day=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const GAP=[1,3,7,14],due=()=>Object.keys(E).filter(k=>Q[k]&&E[k].due&&E[k].due<=day(0));
+let line=Promise.resolve();
+const put=(k,e)=>{E[k]=e;try{localStorage.setItem('day1-errors',JSON.stringify(E))}catch{}
+ if(db)line=line.then(()=>db.doc('errors/'+k).set(e)).then(()=>{saveMsg='Saved to your account.'},()=>{saveMsg='Saving to your account failed. This copy is on this device only.'}).then(()=>{const m=$('#save');if(m)m.textContent=saveMsg});tabs()};
+const miss=k=>put(k,{question:Q[k].q,lesson:Q[k].w,misses:(E[k]?.misses||0)+1,stage:0,due:day(1)});
+const T=[['learn','Learn'],['pic','Picture cases'],['find','Parts quiz'],['check','Machine check'],['fault','Failures'],['book','Notebook']];
+function tabs(){const d=due().length;$('#tabs').innerHTML=T.map(([k,n])=>`<button data-t="${k}" aria-pressed="${S.tab===k}">${n}${k==='book'&&d?' ('+d+')':''}</button>`).join('')}
+function mark(id){document.querySelectorAll('[data-p]').forEach(g=>g.classList.toggle('on',g.dataset.p===id));
+ const k=innerWidth<861?1.45:1;$('#tags').innerHTML=S.tab==='learn'||S.tab==='pic'?P.map((p,i)=>{const[x,y]=NUM[p[0]];return`<g class="${p[0]===id?'sel':''}"><circle cx="${x}" cy="${y}" r="${25*k}"/><text x="${x}" y="${y+11*k}" style="font-size:${30*k}px">${i+1}</text></g>`}).join(''):''}
+const shape={n:x=>`L${x+8} 78L${x+14} 24L${x+42} 17L${x+48} 78L${x+80} 78`,f:x=>`L${x+80} 78`,r:x=>`L${x+8} 60L${x+14} 18L${x+42} 11L${x+48} 60L${x+80} 60`,s:x=>`L${x+8} 78L${x+20} 50L${x+44} 10L${x+50} 78L${x+80} 78`};
+function monitor(v,drop=0){v={...N,...v};v.spo2-=drop;let d='M0 '+(v.cap==='r'?60:78);for(let i=0;i<16;i++)d+=shape[v.cap](i*80);
+ const c=[['HR',v.hr,v.hr>110],['SpO2 %',v.spo2,v.spo2<94],['EtCO2 mmHg',v.et,v.et<25||v.et>45],['FiCO2 mmHg',v.fico2,v.fico2>2],['FiO2 %',v.fio2,v.fio2<25],['Paw cmH2O',v.paw,v.paw>35||v.paw<5],['O2 pipe bar',v.pipe,v.pipe<3]];
+ return `<div class="mon"><svg viewBox="0 0 640 92" preserveAspectRatio="none" role="img" aria-label="Capnogram"><line x1="0" x2="640" y1="80" y2="80"/><g id="wave"><path d="${d}"/></g></svg><div class="nums">${c.map(([k,x,b])=>`<div class="${b?'bad':''}">${k}<b>${x}</b></div>`).join('')}</div></div>`}
+function ask(k,done){const q=Q[k],box=$('#ask');box.innerHTML=`<div class="opts">${mix(q.o.map((t,i)=>[t,i])).map(([t,i])=>`<button data-i="${i}">${esc(t)}</button>`).join('')}</div><div id="say"></div>`;
+ box.onclick=e=>{const b=e.target.closest('[data-i]');if(!b||b.disabled)return;done(b.dataset.i==='0',b)}}
+const say=(h,next,fn)=>{$('#say').innerHTML=`<div class="say">${h}${next?`<p><button class="go" id="next">${next}</button></p>`:''}</div>`;if(next)$('#next').onclick=fn};
+const lock=()=>document.querySelectorAll('[data-i]').forEach(b=>b.disabled=true);
+const V={
+learn(){const p=by[S.part];mark(S.part);$('#panel').innerHTML=`<h2>${no(p[0])}. ${p[1]}</h2><h3 style="margin-top:16px">What it does</h3><p>${p[2]}.</p><h3 style="margin-top:16px">Watch out</h3><p>${p[3]}</p><p><button class="go" id="next">Next part</button></p>`;$('#next').onclick=()=>{S.part=P[(P.indexOf(p)+1)%16][0];draw()}},
+pic(){const g=G[S.g];
+ if(!g){mark();$('#panel').innerHTML=`<h2>${6-S.gw.length} of 6 right first time</h2><p>${S.gw.length?'Your mistakes are in the notebook, due tomorrow.':'Excellent. Try Failures next: the same ideas with harder decisions.'}</p><button class="go" id="next">Start again</button>`;$('#next').onclick=()=>{S.g=S.gd=0;S.gw=[];draw()};return}
+ mark(S.gd?g.a:'');
+ $('#panel').innerHTML=`<p>Case ${S.g+1} of 6</p><p>${g.c}</p><div class="key">${g.k.map(([t,b])=>`<span class="${b?'bad':''}">${t}</span>`).join('')}</div><h2 style="margin-top:14px">${g.q}</h2>`+(S.gd?`<div class="say"><b>Correct: number ${no(g.a)}, ${by[g.a][1]}.</b> ${g.w}</div><img class="shot" src="photos/${g.f}.jpg" width="1200" height="900" alt="${by[g.a][1]}">${g.p?`<div class="pics">${g.p.map(([d,t])=>`<figure><svg viewBox="0 0 200 130" aria-hidden="true">${d}</svg><figcaption>${t}</figcaption></figure>`).join('')}</div>`:''}<h3>What to do, in order</h3><ol>${g.do.map(t=>`<li>${t}</li>`).join('')}</ol><button class="go" id="next">${S.g<5?'Next case':'See result'}</button>`:'<p class="sub">Tap the number on the picture.</p><div id="say"></div>');
+ if(S.gd)$('#next').onclick=()=>{S.g++;S.gd=0;draw();$('#panel').scrollIntoView({block:'start'})}},
+find(){if(!S.find){S.find=mix(P.map(p=>p[0]));S.n=S.ok=0}mark();
+ if(S.n>=16){$('#panel').innerHTML=`<h2>${S.ok} of 16</h2><p>Your mistakes are in the notebook, due tomorrow.</p><button class="go" id="next">New quiz</button>`;$('#next').onclick=()=>{S.find=null;draw()};return}
+ const p=by[S.find[S.n]];$('#panel').innerHTML=`<p>${S.n+1} of 16, ${S.ok} correct</p><h2>Tap this part on the picture:</h2><p>${p[2]}.</p><div id="say"></div>`},
+check(){mark();$('#panel').innerHTML=`<h2>Start of day check</h2><p>Teaching summary. Your hospital checklist and the device manual are the reference.</p>${C.map(([k,t],i)=>`<label><input type="checkbox" id="chk${i}" ${S.checks.includes(i)?'checked':''}><span>${t}</span></label>`).join('')}<p id="cnt"></p><button id="next">Start again</button>`;
+ const cnt=()=>$('#cnt').textContent=S.checks.length===14?'Checklist complete. In real life your senior reviews it with you and the check is recorded.':`${S.checks.length} of 14 done`;cnt();
+ $('#panel').onchange=e=>{const i=+e.target.id.slice(3);S.checks=S.checks.filter(x=>x!==i);if(e.target.checked){S.checks.push(i);mark(C[i][0])}cnt()};$('#next').onclick=()=>{S.checks=[];draw()}},
+fault(){mark();if(S.f===null){$('#panel').innerHTML=monitor({})+`<p>The dashed line is zero CO2.</p><h2>Choose a case</h2><div class="opts">${F.map((f,i)=>`<button data-f="${i}">${f.t}</button>`).join('')}</div>`;$('#panel').onclick=e=>{const b=e.target.closest('[data-f]');if(b){S.f=+b.dataset.f;S.st=S.hit=0;draw()}};return}
+ const f=F[S.f],s=f.s[S.st];if(!s){$('#panel').innerHTML=monitor({})+`<h2>The patient is stable</h2><p>${f.end}</p><p>${S.hit?'Mistakes in this case: '+S.hit+'. They are in your notebook.':'Every decision was right first time.'}</p><button class="go" id="next">Another case</button>`;$('#next').onclick=()=>{S.f=null;draw()};return}
+ $('#panel').innerHTML=`<div id="m">${monitor(s.v)}</div><p>${f.c}</p><h2>${s.q}</h2><div id="ask"></div>`;let bad=0;
+ ask(s.id,(ok,b)=>{if(ok){lock();say(`<b>Correct.</b> ${s.w}`,'Continue',()=>{S.st++;draw()})}else{b.disabled=true;bad++;S.hit++;if(bad===1)miss(s.id);$('#m').innerHTML=monitor(s.v,Math.min(bad*3,9));say('<b>Not that step.</b> The patient is still at risk. Look at the monitor again and choose another action.')}})},
+book(){mark();const d=due(),all=Object.keys(E).filter(k=>Q[k]);if(d.length){const k=d[0];$('#panel').innerHTML=`<p>Reviews due today: ${d.length}</p><h2>${Q[k].q}</h2><div id="ask"></div>`;
+ ask(k,ok=>{lock();const e={...E[k]};if(ok){e.stage++;e.due=e.stage<4?day(GAP[e.stage]):null}else{e.stage=0;e.misses++;e.due=day(1)}put(k,e);say(`<b>${ok?'Correct.':'Answer: '+esc(Q[k].o[0])+'.'}</b> ${Q[k].w}<br>${e.due?'Next review: '+e.due:'All four reviews done.'}`,'Next',draw)});return}
+ $('#panel').innerHTML=`<h2>Notebook</h2><p>Every mistake comes back after 1, 3, 7 and 14 days. <span id="save">${saveMsg}</span></p>`+(all.length?all.sort((a,b)=>(E[a].due||'9')<(E[b].due||'9')?-1:1).map(k=>`<div class="item"><strong>${Q[k].q}</strong><p>${Q[k].w}</p><span class="sub">${E[k].due?'Next review: '+esc(E[k].due):'Mastered'}, mistakes: ${+E[k].misses||0}</span></div>`).join(''):'<p>No mistakes yet. Start with the picture cases or the parts quiz.</p>')}};
+function draw(){const o=$('#panel');o.onclick=o.onchange=null;$('main').classList.toggle('f',S.tab==='fault'||S.tab==='book');$('main').classList.toggle('q',S.tab==='pic');tabs();V[S.tab]()}
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){S.tab=b.dataset.t;draw()}};
+function tap(id){if(S.tab==='pic'){const g=G[S.g];if(!g||S.gd)return;
+  if(id===g.a){S.gd=1;draw();$('#panel .say').scrollIntoView({block:'nearest'})}
+  else{if(!S.gw.includes(g.id)){S.gw.push(g.id);miss(g.id)}mark(id);say(`<b>Not number ${no(id)}.</b> That is the ${by[id][1]}. ${by[id][2]}. Try again.`);$('#say').scrollIntoView({block:'nearest'})}return}
+ if(S.tab==='find'){if(S.n>=16||$('#next'))return;const k=S.find[S.n],ok=k===id;mark(k);if(ok)S.ok++;else miss('p-'+k);say(`<b>${ok?'Correct':'No, that is the '+by[id][1]}.</b> Answer: ${by[k][1]}. ${by[k][3]}`,'Next',()=>{S.n++;draw()})}
+ else{S.part=id;S.tab='learn';draw()}}
+P.forEach((p,i)=>{const g=$(`[data-p=${p[0]}]`);g.setAttribute('tabindex',0);g.setAttribute('role','button');g.setAttribute('aria-label','Part '+(i+1));g.onclick=()=>tap(p[0]);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tap(p[0])}}});
+try{E=JSON.parse(localStorage.getItem('day1-errors'))||{}}catch{}
+const start=s=>{if(s&&s.tab)S={...S,...s};draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
+const refresh=()=>{tabs();if(S.tab==='book'&&!$('#ask'))draw()};
+if(window.claude?.use)claude.use('db').then(async d=>{if(!d)throw 0;const r=await d.collection('errors').get();if(r.metadata?.fromCache&&!r.docs.length)throw 0;
+ const local=E,remote={};r.docs.forEach(x=>remote[x.id]=x.data());E={...local,...remote};db=d;saveMsg='Saved to your account.';for(const k in local)if(!remote[k])put(k,local[k]);refresh()}).catch(()=>{saveMsg='Saved on this device only.';refresh()});
+else{saveMsg='Saved on this device only.'}
+}
+</script>
+</body>
+</html>
